@@ -2,15 +2,16 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "early",
-  "version": "0.4.1",
-  "build": 17,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v0.4.1-build17/KaizenReplaySetup-0.4.1-build17.exe",
-  "size": 29461466,
-  "sha256": "47dbf050ae5cc77451d5db1c079c2ebebcc49a28c86ea2440c69502181bf371b",
+  "version": "1.0",
+  "build": 19,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.0-build19/KaizenReplaySetup-1.0-build19.exe",
+  "size": 29463561,
+  "sha256": "502b08087640a67e8e96e950d395d5d3456dd97a4a277d755915b5ff5d87be08",
   "rollout_percent": 100,
   "notes": [
-    "First update, to try the Install button",
-    "Nothing else has changed"
+    "Skip setup and add prices later",
+    "Updates box moved near the top",
+    "Tidier wording and info marks"
   ],
-  "published": "2026-12-22T15:39:53Z"
+  "published": "2026-12-22T16:03:51Z"
 }
