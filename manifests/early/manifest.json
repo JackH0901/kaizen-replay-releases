@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "app": "kaizen-replay",
+  "channel": "early",
+  "version": "0.4.1",
+  "build": 17,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v0.4.1-build17/KaizenReplaySetup-0.4.1-build17.exe",
+  "size": 29461466,
+  "sha256": "47dbf050ae5cc77451d5db1c079c2ebebcc49a28c86ea2440c69502181bf371b",
+  "rollout_percent": 100,
+  "notes": [
+    "First update, to try the Install button",
+    "Nothing else has changed"
+  ],
+  "published": "2026-12-22T15:39:53Z"
+}
