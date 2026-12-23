@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "app": "kaizen-replay",
+  "channel": "members",
+  "version": "1.2",
+  "build": 26,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.2-build26/KaizenReplaySetup-1.2-build26.exe",
+  "size": 29575200,
+  "sha256": "601e040fa7f3d10f2a3b6d645c511a2492f6e6de8a2a71ee5142944255443c73",
+  "rollout_percent": 100,
+  "notes": [
+    "Chart: 10 more drawing tools, with a style bar, undo, redo and a list of drawings",
+    "12 indicators, with RSI, MACD and others in their own panes",
+    "Right-click menu, pair search (Ctrl+K), 2h and 8h charts, chart looks",
+    "Smoother replay: candles grow, the chart and price scale glide, zoom eases",
+    "Chart-only view (Shift+F) and copy a picture of the chart"
+  ],
+  "published": "2026-12-23T17:25:45Z"
+}
