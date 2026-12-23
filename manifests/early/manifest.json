@@ -2,15 +2,17 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "early",
-  "version": "1.0.1",
-  "build": 21,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.0.1-build21/KaizenReplaySetup-1.0.1-build21.exe",
-  "size": 29465188,
-  "sha256": "d886d837972b5266268c4e4e0dd727aa5084faaba99b664df022df8011244e2c",
+  "version": "1.1",
+  "build": 23,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.1-build23/KaizenReplaySetup-1.1-build23.exe",
+  "size": 29542445,
+  "sha256": "b9426279c2190f5830e9c81a64be6d529bf5226227d5707c82e55be5d4d12a71",
   "rollout_percent": 100,
   "notes": [
-    "A test update from 1.0",
-    "Nothing else has changed"
+    "New iOS look for the Ledger, the replay and Data & app, dark and light",
+    "Replay controls sit in a player bar under the chart",
+    "Bigger chart settings with switches",
+    "Log form on one screen, with a colour for each grade"
   ],
-  "published": "2026-12-22T16:31:28Z"
+  "published": "2026-12-23T15:56:46Z"
 }
