@@ -2,16 +2,15 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "members",
-  "version": "1.5",
-  "build": 40,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.5-build40/KaizenReplaySetup-1.5-build40.exe",
-  "size": 29616326,
-  "sha256": "12bed48d7094675bf11286ea9dae432c2c7002f49d7a6edd8958096589927509",
+  "version": "1.6",
+  "build": 45,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.6-build45/KaizenReplaySetup-1.6-build45.exe",
+  "size": 29622067,
+  "sha256": "0badae58d2730dea43ea3a4d7d663b5d1b5243cc2b3b27d8812c4e394a22496a",
   "rollout_percent": 100,
   "notes": [
-    "Live: go back over the real week on the chart and log what you did with each setup",
-    "Bring in a trade log kept in Notion, screenshots included",
-    "Fixed: minute prices could be read minutes to hours early on some pairs, so some results were wrong"
+    "The app opens on a home screen: pick Backtest, Live or Ledger",
+    "The same Home and Backtest / Live / Ledger switch is at the top of every page"
   ],
-  "published": "2026-12-23T21:37:54Z"
+  "published": "2026-12-23T23:53:18Z"
 }
