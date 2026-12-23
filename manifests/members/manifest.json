@@ -2,16 +2,15 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "members",
-  "version": "1.3.1",
-  "build": 32,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.3.1-build32/KaizenReplaySetup-1.3.1-build32.exe",
-  "size": 29597026,
-  "sha256": "bc04025adc23f421337c7e2adb66d0af64d5d26dd3a3d6f38db9539c48a190fb",
+  "version": "1.4",
+  "build": 36,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.4-build36/KaizenReplaySetup-1.4-build36.exe",
+  "size": 29596577,
+  "sha256": "4e291f09802069e9d1b17bb19f4fd8548a04f0eec66eb799c4f54e0c7e7ab695",
   "rollout_percent": 100,
   "notes": [
-    "The bar replay is now called Kaizen Replay everywhere, saved journal and tags included",
-    "New in 1.3: Prop test, your trades on an FTMO or Funding Pips account",
-    "New in 1.3: automatic daily backups to a folder you choose"
+    "1 Bar and 2 Bar indicators on the chart, with the same rules and settings as on TradingView",
+    "Run to next can stop when a 1 Bar or 2 Bar prints"
   ],
-  "published": "2026-12-23T18:30:09Z"
+  "published": "2026-12-23T19:13:28Z"
 }
