@@ -2,17 +2,16 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "members",
-  "version": "1.3",
-  "build": 29,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.3-build29/KaizenReplaySetup-1.3-build29.exe",
-  "size": 29594507,
-  "sha256": "1d47212193e027bdd710272d220a4c92eaa2e36ca408c2a37a231cb6f48f379f",
+  "version": "1.3.1",
+  "build": 32,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.3.1-build32/KaizenReplaySetup-1.3.1-build32.exe",
+  "size": 29597026,
+  "sha256": "bc04025adc23f421337c7e2adb66d0af64d5d26dd3a3d6f38db9539c48a190fb",
   "rollout_percent": 100,
   "notes": [
-    "Prop test: run your trades through an FTMO or Funding Pips account, or your own rules",
-    "See the chance of passing, equity curve with limits, payouts and months",
-    "Compare risk per trade from 0.25% to 2%, and filter by entry, pair or dates",
-    "Automatic daily backups to a folder you choose, such as OneDrive"
+    "The bar replay is now called Kaizen Replay everywhere, saved journal and tags included",
+    "New in 1.3: Prop test, your trades on an FTMO or Funding Pips account",
+    "New in 1.3: automatic daily backups to a folder you choose"
   ],
-  "published": "2026-12-23T18:12:21Z"
+  "published": "2026-12-23T18:30:09Z"
 }
