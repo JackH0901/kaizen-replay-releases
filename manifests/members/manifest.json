@@ -2,15 +2,18 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "members",
-  "version": "1.6",
-  "build": 45,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.6-build45/KaizenReplaySetup-1.6-build45.exe",
-  "size": 29622067,
-  "sha256": "0badae58d2730dea43ea3a4d7d663b5d1b5243cc2b3b27d8812c4e394a22496a",
+  "version": "1.7",
+  "build": 48,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.7-build48/KaizenEdgeSetup-1.7-build48.exe",
+  "size": 29627043,
+  "sha256": "3e94e26b79e7ddcbd1d812e79b6023805f4101caed21d5cc734aa04baed7cee5",
   "rollout_percent": 100,
   "notes": [
-    "The app opens on a home screen: pick Backtest, Live or Ledger",
-    "The same Home and Backtest / Live / Ledger switch is at the top of every page"
+    "The app is now called Kaizen Edge. Your data and settings stay where they are",
+    "New Kaizen button on the chart: switch AOI, flag line, retest line and more on or off",
+    "AOI, flag line and retest line are now off to start with",
+    "Update prices: downloads only the new days, not everything again",
+    "Ledger views in one row: by grade, monthly, missed trades, screenshots and more"
   ],
-  "published": "2026-12-23T23:53:18Z"
+  "published": "2026-12-24T00:34:27Z"
 }
