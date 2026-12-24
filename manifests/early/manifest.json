@@ -2,18 +2,16 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "early",
-  "version": "1.7",
-  "build": 48,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.7-build48/KaizenEdgeSetup-1.7-build48.exe",
-  "size": 29627043,
-  "sha256": "3e94e26b79e7ddcbd1d812e79b6023805f4101caed21d5cc734aa04baed7cee5",
+  "version": "1.7.1",
+  "build": 51,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.7.1-build51/KaizenEdgeSetup-1.7.1-build51.exe",
+  "size": 29631809,
+  "sha256": "c350595595e521f9965f84151ab609034958284aee4a98e1b8d473805d007c10",
   "rollout_percent": 100,
   "notes": [
-    "The app is now called Kaizen Edge. Your data and settings stay where they are",
-    "New Kaizen button on the chart: switch AOI, flag line, retest line and more on or off",
-    "AOI, flag line and retest line are now off to start with",
-    "Update prices: downloads only the new days, not everything again",
-    "Ledger views in one row: by grade, monthly, missed trades, screenshots and more"
+    "Kaizen menu on the chart: 1 Bar, 2 Bar and News now switch on and off there too",
+    "1 Bar and 2 Bar keep their settings while they're off",
+    "From 1.7: new name Kaizen Edge, Update prices, and Ledger views in one row"
   ],
-  "published": "2026-12-24T00:32:55Z"
+  "published": "2026-12-24T01:02:30Z"
 }
