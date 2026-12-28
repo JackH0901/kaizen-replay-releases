@@ -2,16 +2,17 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "members",
-  "version": "1.7.1",
-  "build": 51,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.7.1-build51/KaizenEdgeSetup-1.7.1-build51.exe",
-  "size": 29631809,
-  "sha256": "c350595595e521f9965f84151ab609034958284aee4a98e1b8d473805d007c10",
+  "version": "1.8",
+  "build": 54,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v1.8-build54/KaizenEdgeSetup-1.8-build54.exe",
+  "size": 29634953,
+  "sha256": "3cabfd533082333340dc3da035980510853b537c40d2a826215f6b84501b4d7e",
   "rollout_percent": 100,
   "notes": [
-    "Kaizen menu on the chart: 1 Bar, 2 Bar and News now switch on and off there too",
-    "1 Bar and 2 Bar keep their settings while they're off",
-    "From 1.7: new name Kaizen Edge, Update prices, and Ledger views in one row"
+    "Backtest now has an account: balance, equity and open profit that move as you trade",
+    "Once a trade is on, you can't go back, as in live trading",
+    "Trades taken in a backtest can't be deleted and their result is fixed",
+    "Pick your starting balance, currency and risk from the account box"
   ],
-  "published": "2026-12-24T01:03:50Z"
+  "published": "2026-12-28T15:38:10Z"
 }
