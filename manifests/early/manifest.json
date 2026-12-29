@@ -2,18 +2,18 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "early",
-  "version": "2.1",
-  "build": 66,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.1-build66/KaizenEdgeSetup-2.1-build66.exe",
-  "size": 29675933,
-  "sha256": "24fd68f211eba4e8ad873b13a74c03d6044d9eafbcf5e09d11c5a8b3b2d6bc1e",
+  "version": "2.2",
+  "build": 69,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.2-build69/KaizenEdgeSetup-2.2-build69.exe",
+  "size": 29674788,
+  "sha256": "dffa804df2f9d7d4a82f1d34c83a16bf047ab74128ee45e571d035c47540174e",
   "rollout_percent": 100,
   "notes": [
-    "Kaizen Edge now has its own membership, checked on the new Membership page",
-    "Fixes 2.0: Live, Backtest and Home open properly again",
-    "Live logging comes first, and every backtest is its own, with its own pairs, dates and balance",
-    "Orders show SL and TP you can drag, wrong trades can be undone, and stops can be fixed or ATR",
-    "New dashboard: equity curve in money, tidy filters, and this week's news on Home"
+    "Click a stop, target, order or drawing, then move it in small steps with the up and down keys",
+    "Ctrl+Z now takes back a moved stop, target or order, and Ctrl+Y puts it on again",
+    "The brush and highlighter draw smooth lines that follow your hand",
+    "The news panel only shows news around the backtest's own date",
+    "Drawings stay in place when you change timeframe"
   ],
-  "published": "2026-12-29T00:31:54Z"
+  "published": "2026-12-29T00:50:32Z"
 }
