@@ -2,18 +2,18 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "members",
-  "version": "2.0",
-  "build": 60,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.0-build60/KaizenEdgeSetup-2.0-build60.exe",
-  "size": 29655729,
-  "sha256": "c7c693fb7581583b748fe8a493939839d4230ae6b745111a33fb1050d2201520",
+  "version": "2.0.1",
+  "build": 63,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.0.1-build63/KaizenEdgeSetup-2.0.1-build63.exe",
+  "size": 29676526,
+  "sha256": "af8f31767a745db9d24d46b0809249c24545289429ac65527d4a9791c48154ec",
   "rollout_percent": 100,
   "notes": [
+    "Fixes 2.0: Live, Backtest and Home open properly again",
     "Live logging comes first, and every backtest is its own, with its own pairs, dates and balance",
     "Orders show SL and TP you can drag, wrong trades can be undone, and stops can be fixed or ATR",
     "New dashboard: equity curve in money, tidy filters, and this week's news on Home",
-    "Gold, US100 and JP225 are in: download their prices from Data & app",
-    "The chart stays still when a trade ends, and wins show a take profit box"
+    "Gold, US100 and JP225 are in: download their prices from Data & app"
   ],
-  "published": "2026-12-28T20:32:57Z"
+  "published": "2026-12-29T00:09:30Z"
 }
