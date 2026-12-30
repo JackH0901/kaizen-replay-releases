@@ -2,18 +2,18 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "early",
-  "version": "2.4",
-  "build": 77,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.4-build77/KaizenEdgeSetup-2.4-build77.exe",
-  "size": 29685968,
-  "sha256": "56ccfab4e3905717fb2d21c1e11f940332115230b67a9697eecfbe9890b15041",
+  "version": "2.4.1",
+  "build": 80,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.4.1-build80/KaizenEdgeSetup-2.4.1-build80.exe",
+  "size": 29694293,
+  "sha256": "3f93865751cf73a10449fd97fb1f794911705f4f8f92e7cacac75036577917d6",
   "rollout_percent": 100,
   "notes": [
+    "Fixed: about 1 sweep in 36 had its two orders treated as separate trades",
+    "Fixed: the 30-trades message of the free version could come back after Not now",
     "New switches: ignore the spread hour candle and the market open candle, both off by default",
     "They're in the Kaizen button on the chart and in Settings > Kaizen indicator",
-    "Ignored candles can be shown, dimmed or hidden on the 1h chart",
-    "The Kaizen indicator now matches the newest TradingView version",
     "Still only on your copy: the free version, to try from Data & app"
   ],
-  "published": "2026-12-30T19:47:23Z"
+  "published": "2026-12-30T19:53:15Z"
 }
