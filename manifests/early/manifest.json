@@ -2,18 +2,17 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "early",
-  "version": "2.4.1",
-  "build": 80,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.4.1-build80/KaizenEdgeSetup-2.4.1-build80.exe",
-  "size": 29694293,
-  "sha256": "3f93865751cf73a10449fd97fb1f794911705f4f8f92e7cacac75036577917d6",
+  "version": "2.5",
+  "build": 84,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.5-build84/KaizenEdgeSetup-2.5-build84.exe",
+  "size": 29689949,
+  "sha256": "5e8ce5f719d69c9f6f3227dd46cdeb53ea1fec54c350567e00ade06b5253f4bf",
   "rollout_percent": 100,
   "notes": [
-    "Fixed: about 1 sweep in 36 had its two orders treated as separate trades",
-    "Fixed: the 30-trades message of the free version could come back after Not now",
-    "New switches: ignore the spread hour candle and the market open candle, both off by default",
-    "They're in the Kaizen button on the chart and in Settings > Kaizen indicator",
+    "Live logs the candle you clicked, and Edit can move an entry to another candle",
+    "Ignored candles: orders and trailing stops now skip them too, the same way as ZEN 4.0",
+    "Both switches (spread hour, market open) are still off until you tick them",
     "Still only on your copy: the free version, to try from Data & app"
   ],
-  "published": "2026-12-31T16:35:20Z"
+  "published": "2026-12-31T16:51:28Z"
 }
