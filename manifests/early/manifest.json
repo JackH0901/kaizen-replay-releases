@@ -2,17 +2,17 @@
   "format": 1,
   "app": "kaizen-replay",
   "channel": "early",
-  "version": "2.5",
-  "build": 84,
-  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.5-build84/KaizenEdgeSetup-2.5-build84.exe",
-  "size": 29689949,
-  "sha256": "5e8ce5f719d69c9f6f3227dd46cdeb53ea1fec54c350567e00ade06b5253f4bf",
+  "version": "2.6",
+  "build": 87,
+  "url": "https://github.com/JackH0901/kaizen-replay-releases/releases/download/v2.6-build87/KaizenEdgeSetup-2.6-build87.exe",
+  "size": 29692750,
+  "sha256": "19ba45be47986b5396f3c734b0d6a14aa1c79e1401cc6d2c1249d2fd61c2034a",
   "rollout_percent": 100,
   "notes": [
-    "Live logs the candle you clicked, and Edit can move an entry to another candle",
-    "Ignored candles: orders and trailing stops now skip them too, the same way as ZEN 4.0",
-    "Both switches (spread hour, market open) are still off until you tick them",
+    "Kaizen Edge is now part of Kaizen Premium: new wording on the Membership page",
+    "If Premium ends, your trade log stays: read it, export it and back it up",
+    "At your 30th backtest trade, a one-time note about ZEN for live trading",
     "Still only on your copy: the free version, to try from Data & app"
   ],
-  "published": "2026-12-31T16:51:28Z"
+  "published": "2026-12-31T19:20:23Z"
 }
